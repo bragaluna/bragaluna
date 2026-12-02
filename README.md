@@ -2,7 +2,7 @@
 
 **`Estudante de Computação`**
 
-Olá! Me chamo Luna e estou no 4º período de Ciência da Computação na UFAM. Sou apaixonada por tecnologia desde pequena e participo de projetos de pesquisa em Machine Learning e Engenharia de Software. Fora da programação, gosto de filmes, de ouvir música e de treinar jiu-jitsu 🐵.
+Olá! Me chamo Luna e estou no 4º período de Ciência da Computação na UFAM
 
 **Pesquisas**
 - Quantificação de biomarcadores de subtipos do câncer de mama por algoritmos de Machine Learning
